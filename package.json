@@ -26,11 +26,11 @@
 	},
 	"homepage": "https://github.com/trenskow/config#readme",
 	"dependencies": {
-		"@trenskow/caseit": "^1.4.35",
-		"@trenskow/dotenv": "^0.1.43",
-		"@trenskow/merge": "^0.1.71",
-		"isvalid": "^5.0.33",
-		"keyd": "^2.1.86"
+		"@trenskow/caseit": "^1.4.36",
+		"@trenskow/dotenv": "^0.1.44",
+		"@trenskow/merge": "^0.1.72",
+		"isvalid": "^5.0.34",
+		"keyd": "^2.1.87"
 	},
 	"devDependencies": {
 		"@eslint/eslintrc": "^3.3.7",
