@@ -29,8 +29,8 @@
 		"@trenskow/caseit": "^1.4.37",
 		"@trenskow/dotenv": "^0.1.45",
 		"@trenskow/merge": "^0.1.73",
-		"isvalid": "^5.0.36",
-		"keyd": "^2.1.89"
+		"isvalid": "^5.0.37",
+		"keyd": "^2.1.90"
 	},
 	"devDependencies": {
 		"@eslint/eslintrc": "^3.3.7",
